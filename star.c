@@ -36,6 +36,26 @@ int main() {
     }
 
     // 3. 하단 역삼각형 및 받침 부분
+    stars = 2 * size;
+
+    for(i = 0; i < size; i++) {
+        blank1 = i;
+
+        for(j = 0; j < blank1; j++)
+            printf(" ");
+        for(j = 0; j < stars; j++) {
+            printf("*");
+        }
+        printf("\n");
+
+        stars -= 2;
+    }
+
+    stars = 2 * size;
+    
+    for(i = 0; i < stars; i++)
+        printf("*");
+    printf("\n");
 
     return 0;
 }
