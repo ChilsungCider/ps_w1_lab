@@ -26,7 +26,14 @@ int main() {
     }
 
     // 2. 중앙 일자 부분
+    for(i = 0; i < size; i++) {
+        stars = 2 * size;
 
+        for(j = 0; j < stars; j++)
+            printf("*");
+
+        printf("\n");
+    }
 
     // 3. 하단 역삼각형 및 받침 부분
 
